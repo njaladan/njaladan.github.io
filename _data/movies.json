@@ -4332,9 +4332,21 @@
       "year": "1993",
       "cover": "/assets/images/movies/b00804c79036.webp",
       "art_source": "https://www.themoviedb.org/movie/424-schindler-s-list"
+    },
+    {
+      "id": "2772e278d7d5",
+      "title": "In the Mood for Love",
+      "year": "2000",
+      "cover": "/assets/images/movies/2772e278d7d5.webp",
+      "art_source": "https://www.themoviedb.org/movie/843"
     }
   ],
   "viewings": [
+    {
+      "film_id": "2772e278d7d5",
+      "date": "2026-11-29",
+      "source": "user_logged"
+    },
     {
       "film_id": "b00804c79036",
       "date": "2026-11-27",
