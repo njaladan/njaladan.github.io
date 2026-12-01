@@ -20,6 +20,14 @@ collections:
     permalink: /:title/
 
 defaults:
+  # Only the landing page belongs in search results; every other page is
+  # noindexed and kept out of the sitemap. The landing page opts back in
+  # via its own front matter.
+  - scope:
+      path: ""
+    values:
+      noindex: true
+      sitemap: false
   - scope:
       type: books
     values:

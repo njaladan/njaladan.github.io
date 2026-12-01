@@ -7,6 +7,8 @@
   <script src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
   <link rel="icon" href="{{ '/assets/images/site/logo.png' | relative_url }}">
   {% seo %}
+  {% if page.noindex %}<meta name="robots" content="noindex">
+  {% endif %}
   {% unless page.full_screen %}<link rel="stylesheet" href="{{ '/assets/css/base.css' | relative_url }}">
   {% endunless %}
   {% for href in page.styles %}<link rel="stylesheet" href="{{ href | relative_url }}">
