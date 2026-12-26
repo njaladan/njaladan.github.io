@@ -4346,11 +4346,23 @@
       "year": "2024",
       "cover": "/assets/images/movies/96e06a4b5252.webp",
       "art_source": "https://www.themoviedb.org/movie/974576-conclave"
+    },
+    {
+      "id": "3b9928c162ad",
+      "title": "Krampus",
+      "year": "2015",
+      "cover": "/assets/images/movies/3b9928c162ad.webp",
+      "art_source": "https://www.themoviedb.org/movie/287903-krampus"
     }
   ],
   "viewings": [
     {
       "film_id": "96e06a4b5252",
+      "date": "2026-12-25",
+      "source": "user_logged"
+    },
+    {
+      "film_id": "3b9928c162ad",
       "date": "2026-12-25",
       "source": "user_logged"
     },
