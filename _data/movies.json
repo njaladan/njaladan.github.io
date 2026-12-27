@@ -4374,9 +4374,21 @@
       "year": "2014",
       "cover": "/assets/images/movies/02a0696282d6.webp",
       "art_source": "https://www.themoviedb.org/movie/116149-paddington"
+    },
+    {
+      "id": "7a50575314d1",
+      "title": "No Country for Old Men",
+      "year": "2007",
+      "cover": "/assets/images/movies/7a50575314d1.webp",
+      "art_source": "https://www.themoviedb.org/movie/6977-no-country-for-old-men"
     }
   ],
   "viewings": [
+    {
+      "film_id": "7a50575314d1",
+      "date": "2026-12-27",
+      "source": "user_logged"
+    },
     {
       "film_id": "6f94ade1a728",
       "date": "2026-12-26",
