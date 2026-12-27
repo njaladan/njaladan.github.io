@@ -4367,6 +4367,13 @@
       "year": "1999",
       "cover": "/assets/images/movies/eaa2a09d9d24.webp",
       "art_source": "https://www.themoviedb.org/movie/10386-the-iron-giant"
+    },
+    {
+      "id": "02a0696282d6",
+      "title": "Paddington",
+      "year": "2014",
+      "cover": "/assets/images/movies/02a0696282d6.webp",
+      "art_source": "https://www.themoviedb.org/movie/116149-paddington"
     }
   ],
   "viewings": [
@@ -4377,6 +4384,11 @@
     },
     {
       "film_id": "eaa2a09d9d24",
+      "date": "2026-12-26",
+      "source": "user_logged"
+    },
+    {
+      "film_id": "02a0696282d6",
       "date": "2026-12-26",
       "source": "user_logged"
     },
