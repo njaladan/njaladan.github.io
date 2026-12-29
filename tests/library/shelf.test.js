@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   compareCards,
+  countLabel,
   groupBy,
   groupKey,
   groupLabels,
@@ -50,6 +51,12 @@ test('groupKey and groupLabels', () => {
     link: '2024',
     noun: 'books'
   });
+});
+
+test('countLabel uses the singular for one', () => {
+  assert.equal(countLabel(1, 'viewings'), '1 viewing');
+  assert.equal(countLabel(1, 'movies'), '1 movie');
+  assert.equal(countLabel(64, 'viewings'), '64 viewings');
 });
 
 test('groupBy keeps first-appearance order', () => {

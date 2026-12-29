@@ -129,7 +129,7 @@ function renderCity(ctx, city) {
   const reveal = () => revealLabel(marker);
   marker.on('click', reveal);
   const node = marker.getElement();
-  asButton(node, city.name + (city.park ? ' National park' : ''), reveal);
+  asButton(node, city.name + (city.park ? ' National Park' : ''), reveal);
   node.addEventListener('focus', reveal);
   ctx.layers.cityMarkers.push({ marker, city });
 }

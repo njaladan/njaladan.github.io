@@ -89,6 +89,15 @@ export function groupLabels(key, kind) {
 }
 
 /**
+ * A count with its noun, singular for one: `1 viewing`, `64 viewings`.
+ * @param {number} total
+ * @param {string} noun Plural noun from groupLabels.
+ * @returns {string}
+ */
+export const countLabel = (total, noun) =>
+  `${total} ${total === 1 ? noun.replace(/s$/, '') : noun}`;
+
+/**
  * Groups items in order of first appearance.
  * @template T
  * @param {T[]} items

@@ -244,7 +244,7 @@ export const US_VISITS = {
   '47': {
     name: 'Tennessee',
     cities: [['Nashville', 36.1627, -86.7816]],
-    parks: [['Great Smoky Mountains National Park', 35.6862, -83.5369]]
+    parks: [['Great Smoky Mountains', 35.6862, -83.5369]]
   },
   '48': { name: 'Texas', cities: [['Austin', 30.2672, -97.7431]], parks: [] },
   '49': {

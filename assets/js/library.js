@@ -13,6 +13,7 @@ import { installBookDialog } from './library/book.js';
 import { installCoverFallbacks, installCoverTilt } from './library/covers.js';
 import {
   compareCards,
+  countLabel,
   groupBy,
   groupKey,
   groupLabels,
@@ -200,7 +201,7 @@ function buildGroup(key, items, kind, folded) {
   heading.append(title);
   if (kind === 'movies') {
     const count = document.createElement('span');
-    count.textContent = `${items.length} ${labels.noun}`;
+    count.textContent = countLabel(items.length, labels.noun);
     heading.append(count);
   }
   const shelf = document.createElement('div');

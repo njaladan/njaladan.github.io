@@ -28,11 +28,11 @@ layout: default
       {% assign undated = site.data.movies.films | where_exp: 'film', 'undated_ids contains film.id' | sort_natural: 'title' %}
       {% capture cards %}{% for viewing in dated %}{% include movie-card.html film_id=viewing.film_id date=viewing.date theater=viewing.theater year=year.name section='dated' %}{% endfor %}{% for film in undated %}{% assign viewing = undated_viewings | where: 'film_id', film.id | first %}{% include movie-card.html film_id=film.id theater=viewing.theater year=year.name section='dated' %}{% endfor %}{% endcapture %}
       {% assign year_id = year.name | prepend: 'y' %}
-      {% include movie-year.html id=year_id key=year.name heading=year.name total=year.size noun='viewings' cards=cards %}
+      {% include movie-year.html id=year_id key=year.name heading=year.name total=year.size noun='viewing' cards=cards %}
     {% endfor %}
     {% assign earlier_ids = site.data.movies.earlier %}
     {% assign earlier = site.data.movies.films | where_exp: 'film', 'earlier_ids contains film.id' | sort_natural: 'title' %}
     {% capture cards %}{% for film in earlier %}{% include movie-card.html film_id=film.id section='earlier' %}{% endfor %}{% endcapture %}
-    {% include movie-year.html id='earlier' key='earlier' heading='Undated' total=site.data.movies.earlier.size noun='movies' cards=cards %}
+    {% include movie-year.html id='earlier' key='earlier' heading='Undated' total=site.data.movies.earlier.size noun='movie' cards=cards %}
   </div>
 </div>
