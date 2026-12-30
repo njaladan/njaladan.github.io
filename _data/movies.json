@@ -4388,9 +4388,21 @@
       "year": "1966",
       "cover": "/assets/images/movies/66b050744fa0.webp",
       "art_source": "https://www.themoviedb.org/movie/797-persona"
+    },
+    {
+      "id": "4cf83605e000",
+      "title": "The Handmaiden",
+      "year": "2016",
+      "cover": "/assets/images/movies/4cf83605e000.webp",
+      "art_source": "https://www.themoviedb.org/movie/290098"
     }
   ],
   "viewings": [
+    {
+      "film_id": "4cf83605e000",
+      "date": "2026-12-29",
+      "source": "user_logged"
+    },
     {
       "film_id": "66b050744fa0",
       "date": "2026-12-28",
